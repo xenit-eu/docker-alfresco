@@ -67,6 +67,7 @@ jobs:
           "enterprise-25.1.0",
           "enterprise-25.3.0",
           "enterprise-25.4.1",
+          "enterprise-25.5.2",
           "enterprise-26.2.2"
         ]
     steps:
